@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1245 508" width="1245" height="508" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-labelledby="a b">
+<title id="a">Payout Copilot AI agent overview</title>
+<desc id="b">The agent runs a ReAct loop with Claude, short-term memory and six read and draft tools. Only code sends payouts, after a yes and a PIN, or cancels transfers, after a yes.</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9BA0A6"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FF5C38"/></marker></defs>
+<rect width="1245" height="508" rx="16" fill="#0B0C0E"/>
+<rect x="40" y="152" width="222" height="33" rx="12" fill="#17191C" stroke="#2A2D31" stroke-width="1.5"/>
+<text x="54" y="174" font-size="15" fill="#8FC1D9" font-weight="400" font-family="ui-monospace,Menlo,Consolas,monospace">get_balances</text>
+<path d="M308 168.5 H268" fill="none" stroke="#9BA0A6" stroke-width="1.8" marker-end="url(#g)"/>
+<rect x="40" y="195" width="222" height="33" rx="12" fill="#17191C" stroke="#2A2D31" stroke-width="1.5"/>
+<text x="54" y="217" font-size="15" fill="#8FC1D9" font-weight="400" font-family="ui-monospace,Menlo,Consolas,monospace">list_suppliers</text>
+<path d="M308 211.5 H268" fill="none" stroke="#9BA0A6" stroke-width="1.8" marker-end="url(#g)"/>
+<rect x="40" y="238" width="222" height="33" rx="12" fill="#17191C" stroke="#2A2D31" stroke-width="1.5"/>
+<text x="54" y="260" font-size="15" fill="#8FC1D9" font-weight="400" font-family="ui-monospace,Menlo,Consolas,monospace">list_transfers</text>
+<path d="M308 254.5 H268" fill="none" stroke="#9BA0A6" stroke-width="1.8" marker-end="url(#g)"/>
+<rect x="40" y="281" width="222" height="33" rx="12" fill="#17191C" stroke="#2A2D31" stroke-width="1.5"/>
+<text x="54" y="303" font-size="15" fill="#8FC1D9" font-weight="400" font-family="ui-monospace,Menlo,Consolas,monospace">get_transfer</text>
+<path d="M308 297.5 H268" fill="none" stroke="#9BA0A6" stroke-width="1.8" marker-end="url(#g)"/>
+<rect x="40" y="324" width="222" height="33" rx="12" fill="#17191C" stroke="#2A2D31" stroke-width="1.5"/>
+<text x="54" y="346" font-size="15" fill="#8FC1D9" font-weight="400" font-family="ui-monospace,Menlo,Consolas,monospace">draft_payout</text>
+<path d="M308 340.5 H268" fill="none" stroke="#9BA0A6" stroke-width="1.8" marker-end="url(#g)"/>
+<rect x="40" y="367" width="222" height="33" rx="12" fill="#17191C" stroke="#2A2D31" stroke-width="1.5"/>
+<text x="54" y="389" font-size="15" fill="#8FC1D9" font-weight="400" font-family="ui-monospace,Menlo,Consolas,monospace">draft_cancel</text>
+<path d="M308 383.5 H268" fill="none" stroke="#9BA0A6" stroke-width="1.8" marker-end="url(#g)"/>
+<path d="M308 168.5 V383.5 M345 276 H308" fill="none" stroke="#9BA0A6" stroke-width="1.8"/>
+<rect x="345" y="237" width="208" height="78" rx="12" fill="#17191C" stroke="#2A2D31" stroke-width="1.5"/>
+<text x="363" y="270" font-size="18" fill="#F4F1EA" font-weight="700">Tools</text>
+<text x="363" y="294" font-size="14" fill="#B9BDC2" font-weight="400">6 · read and draft only</text>
+<rect x="650" y="28" width="240" height="70" rx="12" fill="#17191C" stroke="#2A2D31" stroke-width="1.5"/>
+<text x="668" y="57" font-size="15" fill="#F4F1EA" font-weight="700">Short-term memory</text>
+<text x="668" y="80" font-size="14" fill="#B9BDC2" font-weight="400">Last 10 messages to Claude</text>
+<rect x="650" y="126" width="240" height="70" rx="12" fill="#17191C" stroke="#2A2D31" stroke-width="1.5"/>
+<text x="668" y="156" font-size="18" fill="#F4F1EA" font-weight="700">Memory</text>
+<text x="668" y="179" font-size="14" fill="#B9BDC2" font-weight="400">state.json · one list per tab</text>
+<rect x="650" y="231" width="240" height="90" rx="12" fill="#17191C" stroke="#FF5C38" stroke-width="2"/>
+<text x="668" y="271" font-size="24" fill="#F4F1EA" font-weight="700">Agent</text>
+<text x="668" y="298" font-size="15" fill="#B9BDC2" font-weight="400">ReAct loop</text>
+<rect x="985" y="237" width="220" height="78" rx="12" fill="#17191C" stroke="#6FA3B5" stroke-width="1.5"/>
+<text x="1003" y="270" font-size="18" fill="#F4F1EA" font-weight="700">Anthropic</text>
+<text x="1003" y="294" font-size="15" fill="#8FC1D9" font-weight="400">Claude Sonnet 5.5</text>
+<rect x="650" y="410" width="240" height="70" rx="12" fill="#17191C" stroke="#E6E3DC" stroke-width="1.5"/>
+<text x="668" y="440" font-size="18" fill="#F4F1EA" font-weight="700">Airwallex</text>
+<text x="668" y="463" font-size="14" fill="#B9BDC2" font-weight="400">Sandbox REST APIs</text>
+<path d="M650 276 H559" fill="none" stroke="#9BA0A6" stroke-width="1.8" marker-end="url(#g)"/>
+<path d="M890 276 H979" fill="none" stroke="#9BA0A6" stroke-width="1.8" marker-end="url(#g)"/>
+<path d="M770 231 V202" fill="none" stroke="#9BA0A6" stroke-width="1.8" marker-end="url(#g)"/>
+<path d="M770 126 V104" fill="none" stroke="#9BA0A6" stroke-width="1.8" marker-end="url(#g)"/>
+<path d="M449 315 V445 H644" fill="none" stroke="#9BA0A6" stroke-width="1.8" marker-end="url(#g)" stroke-dasharray="7 6"/>
+<text x="463" y="434" font-size="14" fill="#B9BDC2" font-weight="400">Reads and drafts</text>
+<path d="M770 321 V404" fill="none" stroke="#FF5C38" stroke-width="1.8" marker-end="url(#r)"/>
+<text x="788" y="352" font-size="15" fill="#FF5C38" font-weight="600">Only code sends or cancels</text>
+<text x="788" y="374" font-size="14" fill="#FF5C38" font-weight="400">Payout: after yes + PIN · Cancel: after yes</text>
+</svg>
