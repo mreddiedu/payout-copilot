@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-25 95 2604 1065" width="1302" height="533" font-family="Helvetica,Arial,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Enhanced AI agent overview</title>
+<desc id="d">Planned additions, in green: evals, SSO with maker-checker roles, long-term memory, a mix of models, webhooks, and docs, file and live FX tools.</desc>
+<defs><marker id="m3B7A4F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="27" markerHeight="27" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3B7A4F"/></marker><marker id="mB5432A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="27" markerHeight="27" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B5432A"/></marker><marker id="m8A8D93" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="27" markerHeight="27" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8A8D93"/></marker></defs>
+<rect x="-25" y="95" width="2604" height="1065" rx="32" fill="#F4F2EC"/>
+<text x="20" y="148" font-size="36" fill="#3B7A4F" font-weight="400">Green = what’s next</text>
+<path d="M670 709H579" fill="none" stroke="#8A8D93" stroke-width="4"/>
+<path d="M579 397V769" fill="none" stroke="#8A8D93" stroke-width="4"/>
+<path d="M579 769V992" fill="none" stroke="#3B7A4F" stroke-width="4"/>
+<rect x="15" y="368.0" width="472" height="60" rx="18" fill="#FDFCF9" stroke="#DDDBD3" stroke-width="2"/>
+<text x="38" y="412.0" font-size="36" fill="#3F6C8A" font-weight="400" font-family="'Courier New',Courier,monospace">get_balances</text>
+<path d="M579 398.0H497" fill="none" stroke="#8A8D93" stroke-width="4" marker-end="url(#m8A8D93)"/>
+<rect x="15" y="441.6" width="472" height="60" rx="18" fill="#FDFCF9" stroke="#DDDBD3" stroke-width="2"/>
+<text x="38" y="485.6" font-size="36" fill="#3F6C8A" font-weight="400" font-family="'Courier New',Courier,monospace">list_suppliers</text>
+<path d="M579 471.6H497" fill="none" stroke="#8A8D93" stroke-width="4" marker-end="url(#m8A8D93)"/>
+<rect x="15" y="515.2" width="472" height="60" rx="18" fill="#FDFCF9" stroke="#DDDBD3" stroke-width="2"/>
+<text x="38" y="559.2" font-size="36" fill="#3F6C8A" font-weight="400" font-family="'Courier New',Courier,monospace">list_transfers</text>
+<path d="M579 545.2H497" fill="none" stroke="#8A8D93" stroke-width="4" marker-end="url(#m8A8D93)"/>
+<rect x="15" y="588.8" width="472" height="60" rx="18" fill="#FDFCF9" stroke="#DDDBD3" stroke-width="2"/>
+<text x="38" y="632.8" font-size="36" fill="#3F6C8A" font-weight="400" font-family="'Courier New',Courier,monospace">get_transfer</text>
+<path d="M579 618.8H497" fill="none" stroke="#8A8D93" stroke-width="4" marker-end="url(#m8A8D93)"/>
+<rect x="15" y="662.4" width="472" height="60" rx="18" fill="#FDFCF9" stroke="#DDDBD3" stroke-width="2"/>
+<text x="38" y="706.4" font-size="36" fill="#3F6C8A" font-weight="400" font-family="'Courier New',Courier,monospace">draft_payout</text>
+<path d="M579 692.4H497" fill="none" stroke="#8A8D93" stroke-width="4" marker-end="url(#m8A8D93)"/>
+<rect x="15" y="736.0" width="472" height="60" rx="18" fill="#FDFCF9" stroke="#DDDBD3" stroke-width="2"/>
+<text x="38" y="780.0" font-size="36" fill="#3F6C8A" font-weight="400" font-family="'Courier New',Courier,monospace">draft_cancel</text>
+<path d="M579 766.0H497" fill="none" stroke="#8A8D93" stroke-width="4" marker-end="url(#m8A8D93)"/>
+<rect x="15" y="809.5999999999999" width="472" height="60" rx="18" fill="#FDFCF9" stroke="#3B7A4F" stroke-width="2"/>
+<text x="38" y="853.5999999999999" font-size="36" fill="#3B7A4F" font-weight="400" font-family="'Courier New',Courier,monospace">docs tool</text>
+<path d="M579 839.5999999999999H497" fill="none" stroke="#3B7A4F" stroke-width="4" marker-end="url(#m3B7A4F)"/>
+<rect x="15" y="883.1999999999999" width="472" height="60" rx="18" fill="#FDFCF9" stroke="#3B7A4F" stroke-width="2"/>
+<text x="38" y="927.1999999999999" font-size="36" fill="#3B7A4F" font-weight="400" font-family="'Courier New',Courier,monospace">file I/O</text>
+<path d="M579 913.1999999999999H497" fill="none" stroke="#3B7A4F" stroke-width="4" marker-end="url(#m3B7A4F)"/>
+<rect x="15" y="956.8" width="472" height="60" rx="18" fill="#FDFCF9" stroke="#3B7A4F" stroke-width="2"/>
+<text x="38" y="1000.8" font-size="36" fill="#3B7A4F" font-weight="400" font-family="'Courier New',Courier,monospace">live FX tools</text>
+<path d="M579 986.8H497" fill="none" stroke="#3B7A4F" stroke-width="4" marker-end="url(#m3B7A4F)"/>
+<text x="38" y="1068" font-size="36" fill="#3B7A4F" font-weight="400">… and more</text>
+<rect x="670" y="171" width="515" height="150" rx="32" fill="#FDFCF9" stroke="#3B7A4F" stroke-width="2"/>
+<text x="707" y="240.0" font-size="40" fill="#121214" font-weight="700">Evals</text>
+<text x="707" y="288.0" font-size="31" fill="#3B7A4F" font-weight="400">Real chats as tests</text>
+<rect x="670" y="383" width="515" height="150" rx="32" fill="#FDFCF9" stroke="#3B7A4F" stroke-width="2"/>
+<text x="707" y="452.0" font-size="40" fill="#121214" font-weight="700">Identity · SSO</text>
+<text x="707" y="500.0" font-size="31" fill="#3B7A4F" font-weight="400">Maker-checker roles</text>
+<rect x="1338" y="171" width="515" height="150" rx="32" fill="#FDFCF9" stroke="#DDDBD3" stroke-width="2"/>
+<text x="1375" y="240.0" font-size="34" fill="#121214" font-weight="700">Short-term memory</text>
+<text x="1375" y="288.0" font-size="31" fill="#55565C" font-weight="400">Last 10 messages to Claude</text>
+<rect x="1945" y="171" width="515" height="150" rx="32" fill="#FDFCF9" stroke="#3B7A4F" stroke-width="2"/>
+<text x="1982" y="240.0" font-size="40" fill="#121214" font-weight="700">Long-term memory</text>
+<text x="1982" y="288.0" font-size="31" fill="#3B7A4F" font-weight="400">Audit trail · transfer history</text>
+<rect x="1338" y="383" width="515" height="150" rx="32" fill="#FDFCF9" stroke="#DDDBD3" stroke-width="2"/>
+<text x="1375" y="452.0" font-size="40" fill="#121214" font-weight="700">Memory</text>
+<text x="1375" y="500.0" font-size="31" fill="#55565C" font-weight="400">state.json</text>
+<rect x="670" y="626" width="454" height="166" rx="32" fill="#FDFCF9" stroke="#DDDBD3" stroke-width="2"/>
+<text x="707" y="703.0" font-size="40" fill="#121214" font-weight="700">Tools</text>
+<text x="707" y="751.0" font-size="31" fill="#55565C" font-weight="400">Read and draft only</text>
+<rect x="1338" y="611" width="515" height="194" rx="32" fill="#121214" stroke="#B5432A" stroke-width="3"/>
+<text x="1375" y="702.0" font-size="40" fill="#F4F2EC" font-weight="700">Agent</text>
+<text x="1375" y="750.0" font-size="31" fill="#D9D7D0" font-weight="400">ReAct loop</text>
+<rect x="2067" y="580" width="472" height="166" rx="32" fill="#FDFCF9" stroke="#3B7A4F" stroke-width="2"/>
+<text x="2104" y="657.0" font-size="40" fill="#121214" font-weight="700">Anthropic</text>
+<text x="2104" y="705.0" font-size="31" fill="#3B7A4F" font-weight="400">Mix of LLM models</text>
+<rect x="1338" y="975" width="515" height="150" rx="32" fill="#FDFCF9" stroke="#121214" stroke-width="2"/>
+<text x="1375" y="1044.0" font-size="40" fill="#121214" font-weight="700">Payment Gateway</text>
+<text x="1375" y="1092.0" font-size="31" fill="#55565C" font-weight="400">Sandbox REST APIs</text>
+<rect x="2067" y="975" width="472" height="150" rx="32" fill="#FDFCF9" stroke="#3B7A4F" stroke-width="2"/>
+<text x="2104" y="1044.0" font-size="40" fill="#121214" font-weight="700">Webhooks</text>
+<text x="2104" y="1092.0" font-size="31" fill="#3B7A4F" font-weight="400">paid · failed events</text>
+<path d="M1338 709H1134" fill="none" stroke="#8A8D93" stroke-width="4" marker-end="url(#m8A8D93)"/>
+<path d="M1595 611V543" fill="none" stroke="#8A8D93" stroke-width="4" marker-end="url(#m8A8D93)"/>
+<path d="M1595 383V331" fill="none" stroke="#8A8D93" stroke-width="4" marker-end="url(#m8A8D93)"/>
+<path d="M1853 458H2202V331" fill="none" stroke="#3B7A4F" stroke-width="4" marker-end="url(#m3B7A4F)"/>
+<path d="M1853 663H2057" fill="none" stroke="#3B7A4F" stroke-width="4" marker-end="url(#m3B7A4F)"/>
+<path d="M2302 975V777H1863" fill="none" stroke="#3B7A4F" stroke-width="4" marker-end="url(#m3B7A4F)"/>
+<path d="M1185 458H1262V679H1328" fill="none" stroke="#3B7A4F" stroke-width="4" marker-end="url(#m3B7A4F)"/>
+<path d="M1185 246H1300V637H1328" fill="none" stroke="#3B7A4F" stroke-width="4" stroke-dasharray="15 12" marker-end="url(#m3B7A4F)"/>
+<path d="M898 792V1050H1328" fill="none" stroke="#8A8D93" stroke-width="4" stroke-dasharray="15 12" marker-end="url(#m8A8D93)"/>
+<text x="922" y="952" font-size="36" fill="#55565C" font-weight="400">Reads and drafts</text>
+<path d="M1595 805V965" fill="none" stroke="#B5432A" stroke-width="4" marker-end="url(#mB5432A)"/>
+<text x="1629" y="876" font-size="36" fill="#B5432A" font-weight="400">Payout: after yes + PIN</text>
+<text x="1629" y="922" font-size="36" fill="#B5432A" font-weight="400">Cancel: after yes</text>
+</svg>

@@ -181,13 +181,23 @@ Test suppliers cover three routes: Germany (EUR, SWIFT), the US (USD, local) and
 
 ## What's next
 
+### Enhanced AI agent overview
+
+![Enhanced AI agent overview. Planned additions in green: evals, SSO with maker-checker roles, long-term memory, a mix of models, webhooks, and docs, file and live FX tools](docs/architecture-next.svg)
+
 - **Identity:** SSO and maker-checker roles, so one person drafts and another approves
 - **Webhooks:** paid and failed events instead of polling
 - **Evals:** reviewed chats replayed as regression tests
 - **Long-term memory:** an audit trail and transfer history
 - **Invoice intake:** pick up invoices from email or a phone photo
-- **Live FX tools**
+- **More tools:** docs, file I/O and live FX
 - **Model mix:** smaller models for simple steps, to save tokens
+
+### Close the loop on quality
+
+![Quality loop: develop, release, quality assurance, testing. Today, develop is done, release is partial and QA is manual](docs/quality-loop.svg)
+
+The next step is to review real chats and replay them as regression tests. The loop is based on Sierra's [The Agent Development Life Cycle](https://sierra.ai/blog/agent-development-life-cycle).
 
 ## Project layout
 

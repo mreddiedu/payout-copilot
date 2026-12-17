@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-25 161 2604 988" width="1302" height="494" font-family="Helvetica,Arial,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Close the loop on quality</title>
+<desc id="d">Four steps in a loop: develop, release, quality assurance, testing. Payout Copilot today: develop is done, release is partial, QA is manual.</desc>
+<defs><marker id="m3B7A4F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="27" markerHeight="27" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3B7A4F"/></marker><marker id="mB5432A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="27" markerHeight="27" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B5432A"/></marker><marker id="m8A8D93" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="27" markerHeight="27" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8A8D93"/></marker></defs>
+<rect x="-25" y="161" width="2604" height="988" rx="32" fill="#F4F2EC"/>
+<rect x="15" y="201" width="666" height="392" rx="36" fill="#FDFCF9" stroke="#DDDBD3" stroke-width="2"/>
+<text x="65" y="289" font-size="37" fill="#B5432A" font-weight="700" letter-spacing="3">01 DEVELOP</text>
+<text x="65" y="362" font-size="48" fill="#121214" font-weight="700">Declare guardrails</text>
+<text x="65" y="429" font-size="35" fill="#55565C" font-weight="400">Declare goals and hard guardrails,</text>
+<text x="65" y="478" font-size="35" fill="#55565C" font-weight="400">apart from the model.</text>
+<rect x="865" y="201" width="666" height="392" rx="36" fill="#FDFCF9" stroke="#DDDBD3" stroke-width="2"/>
+<text x="915" y="289" font-size="37" fill="#B5432A" font-weight="700" letter-spacing="3">02 RELEASE</text>
+<text x="915" y="362" font-size="48" fill="#121214" font-weight="700">Immutable snapshots</text>
+<text x="915" y="429" font-size="35" fill="#55565C" font-weight="400">Ship code, prompts, model and</text>
+<text x="915" y="478" font-size="35" fill="#55565C" font-weight="400">knowledge as one snapshot.</text>
+<rect x="865" y="717" width="666" height="392" rx="36" fill="#FDFCF9" stroke="#DDDBD3" stroke-width="2"/>
+<text x="915" y="805" font-size="37" fill="#B5432A" font-weight="700" letter-spacing="3">03 QUALITY ASSURANCE</text>
+<text x="915" y="878" font-size="48" fill="#121214" font-weight="700">Review real chats</text>
+<text x="915" y="945" font-size="35" fill="#55565C" font-weight="400">Experts review sampled</text>
+<text x="915" y="994" font-size="35" fill="#55565C" font-weight="400">conversations and annotate them.</text>
+<rect x="15" y="717" width="666" height="392" rx="36" fill="#FDFCF9" stroke="#DDDBD3" stroke-width="2"/>
+<text x="65" y="805" font-size="37" fill="#B5432A" font-weight="700" letter-spacing="3">04 TESTING</text>
+<text x="65" y="878" font-size="48" fill="#121214" font-weight="700">Replay as tests</text>
+<text x="65" y="945" font-size="35" fill="#55565C" font-weight="400">Every annotated conversation</text>
+<text x="65" y="994" font-size="35" fill="#55565C" font-weight="400">becomes a regression test.</text>
+<path transform="translate(773 397) rotate(0)" d="M-54.0 -11H12.0V-21L54.0 0L12.0 21V11H-54.0z" fill="#B5432A"/>
+<path transform="translate(1198 655) rotate(90)" d="M-43.0 -11H1.0V-21L43.0 0L1.0 21V11H-43.0z" fill="#B5432A"/>
+<path transform="translate(773 913) rotate(180)" d="M-54.0 -11H12.0V-21L54.0 0L12.0 21V11H-54.0z" fill="#B5432A"/>
+<path transform="translate(348 655) rotate(-90)" d="M-43.0 -11H1.0V-21L43.0 0L1.0 21V11H-43.0z" fill="#B5432A"/>
+<rect x="1653" y="201" width="885" height="650" rx="36" fill="#121214" stroke="#121214" stroke-width="2"/>
+<text x="1708" y="293" font-size="37" fill="#EC6645" font-weight="700" letter-spacing="3">PAYOUT COPILOT TODAY</text>
+<text x="1708" y="390" font-size="45" fill="#F4F2EC" font-weight="700">Develop</text>
+<text x="1708" y="447" font-size="35" fill="#C9C8C4" font-weight="400">Guardrails live in policy.py, not the prompt</text>
+<rect x="2353" y="343" width="131" height="57" rx="28.5" fill="#97BFD4"/>
+<text x="2418.5" y="384" font-size="35" fill="#121214" font-weight="700" text-anchor="middle">Done</text>
+<text x="1708" y="544" font-size="45" fill="#F4F2EC" font-weight="700">Release</text>
+<text x="1708" y="601" font-size="35" fill="#C9C8C4" font-weight="400">Git and a pinned model</text>
+<rect x="2330" y="497" width="154" height="57" rx="28.5" fill="#DAD8D2"/>
+<text x="2407.0" y="538" font-size="35" fill="#121214" font-weight="700" text-anchor="middle">Partial</text>
+<text x="1708" y="698" font-size="45" fill="#F4F2EC" font-weight="700">QA</text>
+<text x="1708" y="755" font-size="35" fill="#C9C8C4" font-weight="400">Me, watching live sessions</text>
+<rect x="2319" y="651" width="165" height="57" rx="28.5" fill="#EC6645"/>
+<text x="2401.5" y="692" font-size="35" fill="#121214" font-weight="700" text-anchor="middle">Manual</text>
+</svg>
